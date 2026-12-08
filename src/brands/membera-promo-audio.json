@@ -1,0 +1,27 @@
+{
+  "hook": {
+    "audioSrc": "brands/membera/audio/scene-1-hook.wav",
+    "audioDurationSec": 4.28,
+    "recommendedSceneSec": 4.98
+  },
+  "flip99k": {
+    "audioSrc": "brands/membera/audio/scene-2-flip99k.wav",
+    "audioDurationSec": 5.21,
+    "recommendedSceneSec": 5.91
+  },
+  "starterPack": {
+    "audioSrc": "brands/membera/audio/scene-3-starter.wav",
+    "audioDurationSec": 6.32,
+    "recommendedSceneSec": 7.02
+  },
+  "scaleUp": {
+    "audioSrc": "brands/membera/audio/scene-4-scaleup.wav",
+    "audioDurationSec": 5.85,
+    "recommendedSceneSec": 6.55
+  },
+  "closing": {
+    "audioSrc": "brands/membera/audio/scene-5-closing.wav",
+    "audioDurationSec": 3.9,
+    "recommendedSceneSec": 4.6
+  }
+}

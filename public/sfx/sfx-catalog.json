@@ -1,0 +1,4 @@
+{
+  "description": "Local SFX asset catalog. Add .wav/.mp3 files in public/sfx/ and register their metadata here so coding agents can place audio cues accurately.",
+  "items": []
+}

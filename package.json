@@ -1,0 +1,35 @@
+{
+  "name": "ai-video-engine",
+  "version": "1.0.0",
+  "description": "Advanced programmatic video production engine powered by Remotion, Tailwind v4, Zod, and AI Coding Agents",
+  "private": true,
+  "scripts": {
+    "dev": "remotion studio",
+    "build": "remotion bundle",
+    "render": "remotion render",
+    "still": "remotion still",
+    "typecheck": "tsc --noEmit",
+    "qa:stills": "tsx scripts/render-qa-stills.ts",
+    "tts:membera": "tsx scripts/generate-tts.ts"
+  },
+  "dependencies": {
+    "@remotion/captions": "4.0.548",
+    "@remotion/cli": "4.0.548",
+    "@remotion/google-fonts": "4.0.548",
+    "@remotion/media-utils": "4.0.548",
+    "@remotion/tailwind-v4": "4.0.548",
+    "@remotion/transitions": "4.0.548",
+    "@remotion/zod-types": "4.0.548",
+    "lucide-react": "^0.511.0",
+    "react": "^19.0.0",
+    "react-dom": "^19.0.0",
+    "remotion": "4.0.548",
+    "zod": "4.6.7"
+  },
+  "devDependencies": {
+    "@types/react": "^19.0.0",
+    "tailwindcss": "^4.0.0",
+    "tsx": "^4.19.3",
+    "typescript": "^5.8.0"
+  }
+}
