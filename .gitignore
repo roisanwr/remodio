@@ -6,3 +6,11 @@ build/
 *.log
 .env
 .env.local
+
+# audio hasil npm run voice (bisa dibuat ulang)
+public/videos/
+videos/_galeri/
+
+# salinan skill untuk Antigravity — digenerate ulang dari .claude/skills
+# lewat `npm run skills:sync`. Jangan di-commit.
+.agents/skills/

@@ -1,0 +1,128 @@
+{
+  "judul": "Kenapa langit biru?",
+  "aksen": "#ffc857",
+  "suaraTts": { "seed": 7 },
+  "scenes": [
+    {
+      "id": "hook",
+      "visual": "hook-teks",
+      "layar": "Birunya langit dari mana?",
+      "ucap": "Cahaya matahari itu putih. Terus, biru di langit datang dari mana?",
+      "cue": ["biru"],
+      "data": { "sorot": ["Birunya"], "ikon": "matahari" }
+    },
+    {
+      "id": "konteks",
+      "visual": "potongan",
+      "layar": "Coba jelaskan ke anak kecil",
+      "ucap": "Kamu melihatnya hampir tiap hari, tapi coba jelaskan ke anak kecil.",
+      "cue": ["Kamu", "tapi", "kecil"],
+      "sfx": "whoosh",
+      "data": { "jenis": "chat", "baris": ["Kok langit biru?", "Hmm...", "Ayo, kenapa?"] }
+    },
+    {
+      "id": "campuran",
+      "visual": "analogi",
+      "layar": "Putih itu campuran",
+      "ucap": "Cahaya putih itu sebenarnya campuran semua warna pelangi.",
+      "cue": ["Cahaya", "campuran"],
+      "sfx": "switch",
+      "data": {
+        "kiri": { "ikon": "matahari", "label": "Cahaya putih" },
+        "kanan": { "ikon": "partikel", "label": "Semua warna pelangi" },
+        "penghubung": "berisi"
+      }
+    },
+    {
+      "id": "gelombang",
+      "visual": "banding",
+      "layar": "Cahaya itu gelombang",
+      "ucap": "Cahaya merambat seperti gelombang. Biru gelombangnya pendek, merah gelombangnya panjang.",
+      "cue": ["Biru", "merah"],
+      "sfx": "whip",
+      "transisi": "slide",
+      "data": {
+        "kiri": { "judul": "Biru", "isi": "Gelombangnya pendek dan rapat" },
+        "kanan": { "judul": "Merah", "isi": "Gelombangnya panjang dan renggang" }
+      }
+    },
+    {
+      "id": "hamburan",
+      "visual": "alur",
+      "layar": "Udara memencarkan cahaya",
+      "ucap": "Saat masuk ke udara, cahaya menabrak molekul gas, lalu terhambur. Yang paling banyak terhambur: biru.",
+      "cue": ["udara", "menabrak", "terhambur", "biru"],
+      "sfx": "mouse-click",
+      "data": {
+        "node": [
+          { "ikon": "matahari", "label": "Cahaya masuk udara" },
+          { "ikon": "partikel", "label": "Menabrak molekul gas" },
+          { "ikon": "udara", "label": "Terhambur ke segala arah" },
+          { "ikon": "mata", "label": "Biru paling banyak" }
+        ]
+      }
+    },
+    {
+      "id": "sorot",
+      "visual": "analogi",
+      "layar": "Seperti debu di lampu sorot",
+      "ucap": "Bayangkan lampu sorot menembus ruangan berdebu. Bedanya, di langit, warna biru yang paling banyak dipencarkan.",
+      "cue": ["lampu", "langit"],
+      "sfx": "shutter-modern",
+      "transisi": "zoom",
+      "data": {
+        "kiri": { "ikon": "ide", "label": "Debu memencarkan sorot" },
+        "kanan": { "ikon": "awan", "label": "Udara memencarkan biru" },
+        "penghubung": "mirip"
+      }
+    },
+    {
+      "id": "cakrawala",
+      "visual": "alur",
+      "layar": "Kenapa tepinya pucat?",
+      "ucap": "Perhatikan juga dekat cakrawala. Di sana langit lebih pucat, karena cahayanya melewati lebih banyak udara.",
+      "cue": ["cakrawala", "pucat", "melewati"],
+      "sfx": "none",
+      "data": {
+        "node": [
+          { "ikon": "mata", "label": "Lihat ke cakrawala" },
+          { "ikon": "awan", "label": "Warnanya lebih pucat" },
+          { "ikon": "udara", "label": "Udaranya lebih banyak" }
+        ]
+      }
+    },
+    {
+      "id": "senja",
+      "visual": "banding",
+      "layar": "Kenapa senja jingga?",
+      "ucap": "Waktu senja, jalur cahaya di udara jadi lebih panjang. Birunya keburu terpencar, tersisa merah dan kuning.",
+      "cue": ["senja", "Birunya"],
+      "sfx": "impact",
+      "data": {
+        "kiri": { "judul": "Jalur jauh", "isi": "Cahaya melewati lebih banyak udara" },
+        "kanan": { "judul": "Sisanya", "isi": "Merah dan kuning yang sampai ke mata" },
+        "unggul": "kanan"
+      }
+    },
+    {
+      "id": "rangkuman",
+      "visual": "rangkuman",
+      "layar": "Ingat tiga hal",
+      "ucap": "Jadi ingat tiga hal. Putih itu campuran. Biru paling mudah terhambur. Hamburan itu yang kamu lihat.",
+      "cue": ["Putih", "Biru", "Hamburan"],
+      "sfx": "mouse-click",
+      "data": {
+        "butir": ["Cahaya putih itu campuran", "Biru paling mudah terhambur", "Hamburannya yang kamu lihat"]
+      }
+    },
+    {
+      "id": "cta",
+      "visual": "cta",
+      "layar": "Masih penasaran?",
+      "ucap": "Kalau ini membantu, ikuti untuk penjelasan berikutnya.",
+      "cue": ["ikuti"],
+      "sfx": "page-turn",
+      "data": { "tombol": "Ikuti", "keterangan": "Sumber: NASA Space Place" }
+    }
+  ]
+}

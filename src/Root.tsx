@@ -10,6 +10,9 @@ import {
 } from "./schemas/memberaPromo";
 import { MEMBERA_BRAND } from "./brands/membera";
 import { TRANSITION_FRAMES } from "./design-system/motion";
+import { calculateExplainerMetadata, Explainer } from "./explainer/Explainer";
+import { galleryProps } from "./explainer/gallery";
+import { ExplainerSchema } from "./explainer/schema";
 
 const FPS = 30;
 
@@ -80,6 +83,19 @@ const calculateMemberaMetadata: CalculateMetadataFunction<MemberaPromoProps> = (
 export const RemotionRoot: React.FC = () => {
   return (
     <>
+      {/* Props asli dikirim lewat `npm run render:explainer -- <slug>`. */}
+      <Composition
+        id="Explainer"
+        component={Explainer}
+        durationInFrames={900}
+        fps={FPS}
+        width={1080}
+        height={1920}
+        schema={ExplainerSchema}
+        defaultProps={galleryProps}
+        calculateMetadata={calculateExplainerMetadata}
+      />
+
       <Folder name="Membera">
         <Composition
           id="MemberaPromo99k-9x16"

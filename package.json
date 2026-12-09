@@ -10,13 +10,24 @@
     "still": "remotion still",
     "typecheck": "tsc --noEmit",
     "qa:stills": "tsx scripts/render-qa-stills.ts",
-    "tts:membera": "tsx scripts/generate-tts.ts"
+    "tts:membera": "tsx scripts/generate-tts.ts",
+    "lint": "eslint src",
+    "check": "tsx scripts/check-storyboard.ts",
+    "voice": "tsx scripts/voice.ts",
+    "render:explainer": "tsx scripts/render-explainer.ts",
+    "qa": "tsx scripts/qa.ts",
+    "sfx": "tsx scripts/make-sfx.ts",
+    "skills:sync": "tsx scripts/sync-skills.ts"
   },
   "dependencies": {
+    "@remotion/bundler": "4.0.548",
     "@remotion/captions": "4.0.548",
     "@remotion/cli": "4.0.548",
     "@remotion/google-fonts": "4.0.548",
+    "@remotion/layout-utils": "4.0.548",
+    "@remotion/media": "4.0.548",
     "@remotion/media-utils": "4.0.548",
+    "@remotion/renderer": "4.0.548",
     "@remotion/tailwind-v4": "4.0.548",
     "@remotion/transitions": "4.0.548",
     "@remotion/zod-types": "4.0.548",
@@ -27,7 +38,9 @@
     "zod": "4.6.7"
   },
   "devDependencies": {
+    "@remotion/eslint-config-flat": "^4.0.548",
     "@types/react": "^19.0.0",
+    "eslint": "^9.39.5",
     "tailwindcss": "^4.0.0",
     "tsx": "^4.19.3",
     "typescript": "^5.8.0"

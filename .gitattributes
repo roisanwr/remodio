@@ -1,0 +1,20 @@
+# Normalisasi line ending biar konsisten lintas OS (Windows/Linux/macOS)
+* text=auto eol=lf
+
+# File biner — jangan diubah line ending-nya & jangan di-diff sebagai teks
+*.mp4  binary
+*.mov  binary
+*.wav  binary
+*.mp3  binary
+*.png  binary
+*.jpg  binary
+*.jpeg binary
+*.webp binary
+*.gif  binary
+*.woff binary
+*.woff2 binary
+*.ttf binary
+*.otf binary
+
+# package-lock jangan di-diff di review
+package-lock.json -diff

@@ -1,4 +1,65 @@
 {
   "description": "Local SFX asset catalog. Add .wav/.mp3 files in public/sfx/ and register their metadata here so coding agents can place audio cues accurately.",
-  "items": []
+  "items": [
+    {
+      "id": "whoosh",
+      "file": "sfx/whoosh.wav",
+      "description": "desir sangat pendek untuk pindah scene",
+      "license": "CC0",
+      "source": "https://remotion.media/whoosh.wav",
+      "licensePage": "https://www.remotion.dev/docs/sfx/whoosh",
+      "downloaded": "2026-12-08"
+    },
+    {
+      "id": "whip",
+      "file": "sfx/whip.wav",
+      "description": "cambukan cepat untuk pergantian yang tegas",
+      "license": "CC0",
+      "source": "https://remotion.media/whip.wav",
+      "licensePage": "https://www.remotion.dev/docs/sfx/whip",
+      "downloaded": "2026-12-08"
+    },
+    {
+      "id": "page-turn",
+      "file": "sfx/page-turn.wav",
+      "description": "balik halaman, ganti bagian atau rangkuman",
+      "license": "CC0",
+      "source": "https://remotion.media/page-turn.wav",
+      "licensePage": "https://www.remotion.dev/docs/sfx/page-turn",
+      "downloaded": "2026-12-08"
+    },
+    {
+      "id": "shutter-modern",
+      "file": "sfx/shutter-modern.wav",
+      "description": "jepretan kamera, saat menunjukkan contoh",
+      "license": "CC0",
+      "source": "https://remotion.media/shutter-modern.wav",
+      "licensePage": "https://www.remotion.dev/docs/sfx/shutter-modern",
+      "downloaded": "2026-12-08"
+    },
+    {
+      "id": "mouse-click",
+      "file": "sfx/mouse-click.wav",
+      "description": "klik tiap butir muncul",
+      "license": "CC0",
+      "source": "https://remotion.media/mouse-click.wav",
+      "licensePage": "https://www.remotion.dev/docs/sfx/mouse-click",
+      "downloaded": "2026-12-08"
+    },
+    {
+      "id": "switch",
+      "file": "sfx/switch.wav",
+      "description": "saklar, tiap butir atau pilihan",
+      "license": "CC0",
+      "source": "https://remotion.media/switch.wav",
+      "licensePage": "https://www.remotion.dev/docs/sfx/ui-switch",
+      "downloaded": "2026-12-08"
+    },
+    {
+      "id": "impact",
+      "file": "sfx/impact.wav",
+      "description": "dentum rendah untuk satu poin besar",
+      "license": "dibuat sendiri (scripts/make-sfx.ts)"
+    }
+  ]
 }
