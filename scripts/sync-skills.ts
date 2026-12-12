@@ -6,7 +6,13 @@ import fs from "node:fs";
 import path from "node:path";
 import { ROOT } from "./lib/common";
 
-for (const name of ["video-naskah", "video-storyboard", "video-produksi", "video-review"]) {
+for (const name of [
+  "video-naskah",
+  "video-storyboard",
+  "video-produksi",
+  "video-review",
+  "oase-carousel",
+]) {
   fs.cpSync(path.join(ROOT, ".claude", "skills", name), path.join(ROOT, ".agents", "skills", name), {
     recursive: true,
   });

@@ -1,5 +1,20 @@
 import React from "react";
-import { Composition, Folder, type CalculateMetadataFunction } from "remotion";
+import { Composition, Folder, Still, type CalculateMetadataFunction } from "remotion";
+import { CarouselSlide, TOTAL_SLIDES } from "./carousel/Slide";
+import { SLIDE, type CarouselMode } from "./carousel/theme";
+import { GenericSlide } from "./carousel/GenericSlide";
+import { CAROUSELS } from "./carousel/content";
+import { BackgroundCatalogSlide } from "./carousel/BackgroundCatalogSlide";
+import { DARK_BACKGROUNDS } from "./carousel/backgrounds";
+import { MockupCatalogSlide } from "./carousel/MockupCatalogSlide";
+import { MOCKUP_PRESETS } from "./carousel/mockups";
+import { OaseV2BgCatalogSlide } from "./carousel/oasev2/BgCatalogSlide";
+import { OaseV2DarkBgCatalogSlide } from "./carousel/oasev2/BgCatalogSlideDark";
+import { OASEV2_BACKGROUNDS } from "./carousel/oasev2/backgrounds";
+import { OASEV2_DARK_BACKGROUNDS } from "./carousel/oasev2/backgrounds-dark";
+import { OASEV2_CAROUSELS } from "./carousel/oasev2/content";
+import { OaseV2CarouselSlide } from "./carousel/oasev2/Slide";
+import { OASEV2_SLIDE } from "./design-system/brand-oasev2";
 import { EngineStarter } from "./compositions/EngineStarter";
 import { MemberaPromo99k } from "./compositions/MemberaPromo99k";
 import { StoryboardSchema, type StoryboardProps } from "./schemas/storyboard";
@@ -109,6 +124,137 @@ export const RemotionRoot: React.FC = () => {
           calculateMetadata={calculateMemberaMetadata}
         />
       </Folder>
+
+      {(["terang", "gelap"] as CarouselMode[]).map((mode) => (
+        <Folder key={mode} name={`Carousel-01-${mode}`}>
+          {Array.from({ length: TOTAL_SLIDES }, (_, i) => (
+            <Still
+              key={i}
+              id={`C01-${mode}-${i + 1}`}
+              component={CarouselSlide}
+              width={SLIDE.width}
+              height={SLIDE.height}
+              defaultProps={{ index: i + 1, mode }}
+            />
+          ))}
+        </Folder>
+      ))}
+
+      {CAROUSELS.map((c) => (
+        <Folder key={c.id} name={`Carousel-${c.slug}`}>
+          {(["gelap", "terang"] as CarouselMode[]).flatMap((mode) =>
+            c.slides.map((_, i) => (
+              <Still
+                key={`${mode}-${i}`}
+                id={`${c.id}-${mode}-${i + 1}`}
+                component={GenericSlide}
+                width={SLIDE.width}
+                height={SLIDE.height}
+                defaultProps={{ carousel: c.id, index: i + 1, mode }}
+              />
+            )),
+          )}
+        </Folder>
+      ))}
+
+      <Folder name="Membera-Dark-Backgrounds">
+        {DARK_BACKGROUNDS.flatMap((bg) => [
+          <Still
+            key={`preview-${bg.id}`}
+            id={`BG-${bg.code}-${bg.id}-preview`}
+            component={BackgroundCatalogSlide}
+            width={SLIDE.width}
+            height={SLIDE.height}
+            defaultProps={{ bg: bg.id, variant: "preview" as const }}
+          />,
+          <Still
+            key={`polos-${bg.id}`}
+            id={`BG-${bg.code}-${bg.id}-polos`}
+            component={BackgroundCatalogSlide}
+            width={SLIDE.width}
+            height={SLIDE.height}
+            defaultProps={{ bg: bg.id, variant: "polos" as const }}
+          />,
+        ])}
+      </Folder>
+
+      <Folder name="Membera-Device-Mockups">
+        {MOCKUP_PRESETS.flatMap((m) => [
+          <Still
+            key={`preview-${m.id}`}
+            id={`MK-${m.code}-${m.id}-preview`}
+            component={MockupCatalogSlide}
+            width={SLIDE.width}
+            height={SLIDE.height}
+            defaultProps={{ preset: m.id, variant: "preview" as const }}
+          />,
+          <Still
+            key={`transparan-${m.id}`}
+            id={`MK-${m.code}-${m.id}-transparan`}
+            component={MockupCatalogSlide}
+            width={SLIDE.width}
+            height={SLIDE.height}
+            defaultProps={{ preset: m.id, variant: "transparan" as const }}
+          />,
+        ])}
+      </Folder>
+
+      <Folder name="OaseV2-SkyJuz-Backgrounds">
+        {OASEV2_BACKGROUNDS.flatMap((bg) => [
+          <Still
+            key={`preview-${bg.id}`}
+            id={`OaseV2-BG-${bg.code}-${bg.id}-preview`}
+            component={OaseV2BgCatalogSlide}
+            width={OASEV2_SLIDE.width}
+            height={OASEV2_SLIDE.height}
+            defaultProps={{ bg: bg.id, variant: "preview" as const }}
+          />,
+          <Still
+            key={`polos-${bg.id}`}
+            id={`OaseV2-BG-${bg.code}-${bg.id}-polos`}
+            component={OaseV2BgCatalogSlide}
+            width={OASEV2_SLIDE.width}
+            height={OASEV2_SLIDE.height}
+            defaultProps={{ bg: bg.id, variant: "polos" as const }}
+          />,
+        ])}
+      </Folder>
+
+      <Folder name="OaseV2-OasePill-Dark-Backgrounds">
+        {OASEV2_DARK_BACKGROUNDS.flatMap((bg) => [
+          <Still
+            key={`dark-preview-${bg.id}`}
+            id={`OaseV2-DarkBG-${bg.code}-${bg.id}-preview`}
+            component={OaseV2DarkBgCatalogSlide}
+            width={OASEV2_SLIDE.width}
+            height={OASEV2_SLIDE.height}
+            defaultProps={{ bg: bg.id, variant: "preview" as const }}
+          />,
+          <Still
+            key={`dark-polos-${bg.id}`}
+            id={`OaseV2-DarkBG-${bg.code}-${bg.id}-polos`}
+            component={OaseV2DarkBgCatalogSlide}
+            width={OASEV2_SLIDE.width}
+            height={OASEV2_SLIDE.height}
+            defaultProps={{ bg: bg.id, variant: "polos" as const }}
+          />,
+        ])}
+      </Folder>
+
+      {OASEV2_CAROUSELS.map((c) => (
+        <Folder key={c.id} name={`OaseV2-Carousel-${c.slug}`}>
+          {c.slides.map((_, i) => (
+            <Still
+              key={`sky-juz-${i}`}
+              id={`OaseV2-${c.id}-sky-juz-${i + 1}`}
+              component={OaseV2CarouselSlide}
+              width={OASEV2_SLIDE.width}
+              height={OASEV2_SLIDE.height}
+              defaultProps={{ carouselId: c.id, index: i + 1 }}
+            />
+          ))}
+        </Folder>
+      ))}
 
       <Folder name="Starter-Templates">
         <Composition

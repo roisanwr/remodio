@@ -14,3 +14,18 @@ videos/_galeri/
 # salinan skill untuk Antigravity — digenerate ulang dari .claude/skills
 # lewat `npm run skills:sync`. Jangan di-commit.
 .agents/skills/
+
+# Di dalam konten/, hanya lacak starter kits (_shared/ & _templates-*/).
+# Semua hasil produksi konten (01-..., 02-..., naskah/hasil episode) tetap lokal.
+konten/*
+!konten/_shared/
+!konten/membera/
+!konten/oasev2/
+konten/membera/*
+!konten/membera/carousel/
+konten/membera/carousel/*
+!konten/membera/carousel/_templates-*/
+konten/oasev2/*
+!konten/oasev2/carousel/
+konten/oasev2/carousel/*
+!konten/oasev2/carousel/_templates-*/

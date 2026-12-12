@@ -60,4 +60,7 @@ Membera menyasar **dua segmen sekaligus** dalam satu ekosistem:
 ## 5. Aset Resmi
 - **Logo Mark (Icon Only):** `public/brands/membera/logo-mark.png` (untuk watermark, badge, transisi, ikon aplikasi)
 - **Logo Full (Wordmark):** `public/brands/membera/logo-full.png` (untuk intro/outro & lockup CTA — gunakan di atas latar putih/terang)
+- **Logo horizontal (mark + wordmark, transparan):** `public/brands/membera/logo-horizontal.png` (di latar terang/krem); `logo-horizontal-krem.png` (wordmark krem, di latar gelap)
+- **Logo mark transparan (dipotong rapat):** `public/brands/membera/logo-mark-transparan.png`; **logo tumpuk:** `logo-stack.png`
+- Sumber master: `D:\Obsidian\` (`logo-samping.png`, `logo fix1.png`, `logo-full.png`, file `.af` untuk edit)
 - **Audio / TTS:** *(Menyusul — akan disambungkan ke engine TTS lokal GPU)*
