@@ -12,6 +12,9 @@ for (const name of [
   "video-produksi",
   "video-review",
   "oase-carousel",
+  "blender-diorama-reel",
+  "voicestudio",
+  "quran-audio-clip",
 ]) {
   fs.cpSync(path.join(ROOT, ".claude", "skills", name), path.join(ROOT, ".agents", "skills", name), {
     recursive: true,

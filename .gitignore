@@ -6,6 +6,11 @@ build/
 *.log
 .env
 .env.local
+__pycache__/
+*.pyc
+
+# hasil produksi proyek blender/diorama lokal (render MP4, audio, .blend)
+projects/
 
 # audio hasil npm run voice (bisa dibuat ulang)
 public/videos/
